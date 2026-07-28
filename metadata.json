@@ -1,0 +1,6 @@
+{
+  "name": "Caderno de Leitura Ativa",
+  "description": "Aplicativo de leitura ativa de PDFs com anotações, fichamentos, citações e feed de notas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
